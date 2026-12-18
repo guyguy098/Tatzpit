@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T17:02:10.016Z",
+  "updated": "2026-12-18T23:15:20.578Z",
   "source": "GDELT + RSS + Gemini",
-  "articles_processed": 63,
+  "articles_processed": 94,
   "gemini_success": false,
   "countries": [
     {
